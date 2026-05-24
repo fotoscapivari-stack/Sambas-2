@@ -1,0 +1,15 @@
+{
+  "name": "Sambas",
+  "short_name": "Sambas",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1E1103",
+  "theme_color": "#1E1103",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
